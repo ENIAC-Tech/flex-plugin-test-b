@@ -2,6 +2,7 @@
   "schemaVersion": "1.0",
   "uuid": "@ENIAC-Tech/flex-plugin-test-b",
   "name": "Flex Plugin Test B",
+  "icon": "mdi-alpha-b-box",
   "repo": "https://github.com/ENIAC-Tech/flex-plugin-test-b",
   "description": "FlexPluginTest chain middle — depends on flex-plugin-test-c.",
   "author": {
